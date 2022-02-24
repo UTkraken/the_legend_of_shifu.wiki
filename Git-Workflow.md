@@ -1,7 +1,7 @@
 # Comment utiliser Git durant le projet ? 
 
 ## Petit rappel de Gitflow pour avoir les commandes sous la main
-La convention de nomage des branches pour le projet est défini par Gitflow.
+La convention de nommage des branches pour le projet est définie par Gitflow.
 
 ### Au début du projet
 ```
