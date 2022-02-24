@@ -1,0 +1,1 @@
+# Comment utiliser Git durant le projet ? 
